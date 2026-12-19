@@ -1,0 +1,13 @@
+metric,value,unit,source
+bed_days_65plus_share,62,percent 2014/15,NAO 2016
+frailty_hospital_care_home,>50,percent adults,BGS
+severe_frailty_emergency_admissions_irr,3.16,ratio vs non-frail,Age and Ageing 2019
+severe_frailty_inpatient_days_irr,7.26,ratio vs non-frail,Age and Ageing 2019
+extra_emergency_admissions_frailty,1.0,million per year,Age and Ageing 2019
+extra_patient_days_frailty,61.5,million per year,Age and Ageing 2019
+extra_cost_uk_frailty,5.8,£bn per year 2013/14 costs,Age and Ageing 2019
+delayed_bed_days_no_acute_need,2.7,million,NAO 2016
+delayed_cost,820,£m gross,NAO 2016
+medically_fit_beds_winter_2024_25,13000,per day approx,Parliament 2025
+muscle_strength_loss,5,percent per day in bed,NAO 2016
+quarter_beds_claim,dementia not frailty alone,correction,BGS evidence
