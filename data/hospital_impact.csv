@@ -10,4 +10,4 @@ delayed_bed_days_no_acute_need,2.7,million,NAO 2016
 delayed_cost,820,£m gross,NAO 2016
 medically_fit_beds_winter_2024_25,13000,per day approx,Parliament 2025
 muscle_strength_loss,5,percent per day in bed,NAO 2016
-quarter_beds_claim,dementia not frailty alone,correction,BGS evidence
+dementia_bed_occupancy,up to 25,percent of hospital beds,BGS evidence to Parliament

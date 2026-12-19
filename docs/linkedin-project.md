@@ -11,4 +11,4 @@ Built a reproducible open-data analysis of frailty in England using published OH
 **Skills:** Data Analysis · Python · Public Health · Programme Delivery · Dashboard Reporting
 
 
-Updated: hospital impact — 62% bed days 65+, severe frailty 3.16× emergency admissions, £5.8bn/year, delayed discharge and deconditioning. Quarter-of-beds claim corrected to dementia in sources.
+Updated: hospital impact — people with dementia occupy up to a quarter of hospital beds (BGS); older patients (65+) occupied 62% of hospital bed days in 2014/15 (NAO); frailty affects over half of adults in hospital/care-home settings (BGS); severe frailty 3.16× emergency admissions, £5.8bn/year, delayed discharge and deconditioning.

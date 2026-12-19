@@ -31,11 +31,11 @@ python3 analysis/analysis.py
 MIT. Data remains © its publishers under Open Government Licence where applicable.
 
 ## Why frailty is a problem — hospital impact
-- **Correction on “a quarter of beds”:** published UK sources attribute *up to a quarter of hospital beds occupied by people with dementia* (not frailty alone). Frailty impact is larger in bed-days: older patients (65+) occupied **62% of hospital bed days** in 2014/15 (NAO), and frailty affects **over half of adults in hospital/care-home settings** (BGS).
+- People with dementia occupy **up to a quarter of hospital beds** (BGS evidence to Parliament / peri-operative dementia guideline). Older patients (65+) occupied **62% of hospital bed days** in 2014/15 (NAO, *Discharging older patients from hospital*, 2016), and frailty affects **over half of adults in hospital/care-home settings** (BGS, *Joining the Dots*).
 - Severe frailty: **3.16× emergency admissions** and **7.26× inpatient days** vs non-frail; frailty associated with ~**1.0m extra emergency admissions** and **61.5m extra patient days/year** (Age and Ageing, CPRD England).
 - Extra annual cost per person: **£561 mild, £1,209 moderate, £2,108 severe**; **£5.8bn/year UK** (2013/14 costs).
 - Delayed discharge: NAO estimated **2.7m bed days** occupied by older patients no longer needing acute treatment, **£820m** gross cost; winter 2024/25 nearly **13,000 beds/day** medically fit for discharge, **1 in 7 beds** (Parliament/NHS England data).
 - Deconditioning: older people can lose **5% muscle strength per day** in a hospital bed (NAO); longer stays raise functional decline, readmission and loss of independence.
 - Average emergency inpatient stay for older patients **11.9 days** (NAO 2014/15).
 
-Sources: BGS Joining the Dots; Han et al. Age and Ageing 2019; NAO Discharging older patients 2016; Health and Social Care Committee delayed-discharge letter 2025; dementia quarter-beds wording in BGS evidence to Parliament / peri-operative dementia guideline.
+Sources: BGS Joining the Dots; Han et al. Age and Ageing 2019; NAO Discharging older patients 2016; Health and Social Care Committee delayed-discharge letter 2025; BGS evidence to Parliament / peri-operative dementia guideline (dementia bed occupancy).
