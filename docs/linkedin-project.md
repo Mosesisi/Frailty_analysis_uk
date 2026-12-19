@@ -2,7 +2,7 @@
 
 **Project name:** Frailty in England — Open Data Analysis & Dashboard
 **Associated with:** NHS England (personal portfolio project, open data only)
-**Project URL:** https://github.com/Mosesisi/frailty-analysis-uk
+**Project URL:** https://github.com/Mosesisi/Frailty_analysis_uk
 **Dates:** December 2026 – Present
 
 **Description:**
